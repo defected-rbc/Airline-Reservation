@@ -1,0 +1,4 @@
+BOOK270654,m,m@gmail.com,Male,AI002,A1,3541.666667,Bronze,Business,Active,Standard,Vegetarian,2
+BOOK592681,m,g@gmail.com,Female,AI002,A1,3562.500000,Bronze,Business,Active,XL,None,1
+BOOK649187,M,m@gmail.com,Female,AI002,A1,3196.875000,Gold,Business,Active,XL,None,1
+BOOK769276,Mahak,m@gmail.com,Female,AI003,A1,3053.250000,Gold,Business,Active,Standard,None,None
